@@ -3,9 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DJ Oz | Experiência Sonora Premium</title>
-    
-    <link rel="stylesheet" href="style.css?v=1.0.8">
+    <title>DJ Oz | Casamentos, 15 Anos e Eventos em Sorocaba, Itu, Campinas e Indaiatuba</title>
+    <meta name="description" content="DJ Oz Eventos: mais de 15 anos de experiência (ex-Espaço Oz / ABC), agora com estrutura itinerante completa de som, iluminação e telão para casamentos, 15 anos, bodas e confraternizações em Sorocaba, Itu, Campinas, Indaiatuba e região.">
+
+    <!-- Open Graph / Prévia para WhatsApp e Redes Sociais -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://osmar1412.github.io/Dj-Oz/">
+    <meta property="og:title" content="DJ Oz | Casamentos, 15 Anos e Eventos — Sorocaba, Itu, Campinas e Indaiatuba">
+    <meta property="og:description" content="Mais de 15 anos transformando pistas com repertório eclético e estruturas itinerantes completas de som, iluminação e telão.">
+    <meta property="og:image" content="https://osmar1412.github.io/Dj-Oz/imagens/hero-bg.png">
+
+    <link rel="stylesheet" href="style.css?v=1.1.0">
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
 </head>
@@ -15,46 +23,133 @@
     <nav class="menu" id="main-nav">
         <a href="#">Início</a>
         <a href="#sobre">Sobre</a>
+        <a href="#estruturas">Estruturas</a>
         <a href="#sets">Sets</a>
-        <a href="#contato">Contato</a>
         <a href="eventos.html">Eventos</a>
+        <a href="midiakit.html">Mídia Kit</a>
+        <a href="#contato">Contato</a>
     </nav>
 
     <header class="hero">
         <img id="logo" class="logo-img" alt="DJ Oz Logo">
         <p id="descricao" class="descricao"></p>
+        <p class="hero-region">📍 Sorocaba • Itu • Campinas • Indaiatuba e Região</p>
 
         <div class="hero-actions">
             <a href="#contato" id="contratar-btn" class="btn" onclick="const target = document.getElementById('contato'); if (target) { window.scrollTo({ top: target.offsetTop - 90, behavior: 'smooth' }); } return false;">
-                🎧 Contratar Agora
+                🎧 Solicitar Orçamento
+            </a>
+            <a href="midiakit.html" class="btn btn-secondary">
+                📄 Ver Mídia Kit
             </a>
         </div>
     </header>
 
     <section id="sobre" class="reveal-section">
-        <h2>Sobre o Artista</h2>
-        <p class="sobre-texto">
-            DJ profissional especializado em criar experiências únicas e memoráveis. 
-            Com uma curadoria musical impecável e mixagens envolventes, transformo pistas de dança em momentos inesquecíveis.
-            Elevando a energia do seu evento através da música e da tecnologia.
-        </p>
+        <h2>Nossa Trajetória</h2>
+        <div class="sobre-texto">
+            <p>
+                Com uma história construída desde os anos 2000 no ABC Paulista — somando <strong>5 anos na empresa DJ de Casamento</strong> e <strong>11 anos como proprietário do Espaço Oz</strong> (oferecendo espaço completo com som, iluminação e telão) — o <strong>DJ Oz</strong> traz toda essa bagagem agora para <strong>Sorocaba, Itu, Campinas, Indaiatuba e região</strong>.
+            </p>
+            <p class="sobre-paragrafo-2">
+                Atuando hoje no formato <strong>itinerante com estruturas próprias adaptáveis</strong> para cada porte de festa, somos especializados em <strong>casamentos, 15 anos, bodas e confraternizações</strong>. Nosso repertório é <strong>100% eclético</strong> e personalizado, sempre com um único foco: manter a pista cheia de energia, alegria e momentos inesquecíveis.
+            </p>
+        </div>
+
+        <div class="trajetoria-badges">
+            <div class="badge-item">
+                <strong>+16 Anos</strong>
+                <span>De experiência em eventos</span>
+            </div>
+            <div class="badge-item">
+                <strong>11 Anos</strong>
+                <span>À frente do Espaço Oz</span>
+            </div>
+            <div class="badge-item">
+                <strong>5 Anos</strong>
+                <span>DJ de Casamento (Anos 2000)</span>
+            </div>
+            <div class="badge-item">
+                <strong>Eclético</strong>
+                <span>Foco total em pista cheia</span>
+            </div>
+        </div>
 
         <div class="mva-container">
             <div class="mva-card">
                 <div class="mva-icon">🎯</div>
                 <h3>Missão</h3>
-                <p>Elevar a energia de cada evento, criando experiências sonoras memoráveis e personalizadas através da música e da tecnologia.</p>
+                <p>Elevar a energia de cada celebração com repertório eclético, leitura de pista apurada e estrutura técnica impecável do início ao fim.</p>
             </div>
             <div class="mva-card">
                 <div class="mva-icon">👁️</div>
                 <h3>Visão</h3>
-                <p>Ser referência de excelência sonora no mercado de eventos, consolidando a marca DJ Oz como sinônimo de inovação e alta performance.</p>
+                <p>Ser referência em DJ e estrutura itinerante para casamentos e eventos sociais em Sorocaba, Itu, Campinas, Indaiatuba e região.</p>
             </div>
             <div class="mva-card">
                 <div class="mva-icon">✨</div>
                 <h3>Valores</h3>
-                <p>Profissionalismo, inovação constante, sintonia fina com o público, pontualidade e dedicação total ao sucesso de cada festa.</p>
+                <p>Experiência real de quem já geriu espaço próprio: pontualidade, zero improviso, respeito ao espaço e sintonia total com o público e assessoria.</p>
             </div>
+        </div>
+    </section>
+
+    <section id="estruturas" class="reveal-section">
+        <h2>Eventos & Estruturas</h2>
+        <p class="secao-subtitulo">
+            Atuação itinerante com composições sob medida para chácaras, fazendas, salões, buffets e empresas.
+        </p>
+
+        <div class="especialidades-pills">
+            <span class="pill">💍 Casamentos</span>
+            <span class="pill">👑 15 Anos</span>
+            <span class="pill">🥂 Bodas</span>
+            <span class="pill">🎉 Aniversários</span>
+            <span class="pill">🏢 Confraternizações</span>
+            <span class="pill">🎶 Repertório Eclético</span>
+        </div>
+
+        <div class="estruturas-grid">
+            <div class="estrutura-card">
+                <div class="estrutura-tag">Formato Compacto</div>
+                <h3>Estrutura Essencial</h3>
+                <p>Ideal para mini weddings, bodas, almoços comemorativos e reuniões intimistas com som limpo e elegante.</p>
+                <ul>
+                    <li>DJ Oz com repertório eclético personalizado</li>
+                    <li>Sonorização profissional dimensionada ao ambiente</li>
+                    <li>Iluminação compacta para pista</li>
+                    <li>Montagem limpa e discreta</li>
+                </ul>
+            </div>
+
+            <div class="estrutura-card destaque">
+                <div class="estrutura-tag">Mais Procurada</div>
+                <h3>Festa Completa</h3>
+                <p>A escolha perfeita para casamentos, festas de 15 anos e aniversários em salões, buffets e chácaras.</p>
+                <ul>
+                    <li>DJ Oz + curadoria completa (recepção, jantar e pista)</li>
+                    <li>Som de alta performance e potência para pista cheia</li>
+                    <li>Iluminação de pista dinâmica e envolvente</li>
+                    <li>Sincronia total com cerimonial e cronograma</li>
+                </ul>
+            </div>
+
+            <div class="estrutura-card">
+                <div class="estrutura-tag">Alto Impacto</div>
+                <h3>Experiência Premium</h3>
+                <p>Estrutura robusta para casamentos de médio/grande porte, debutantes, bodas especiais e eventos corporativos.</p>
+                <ul>
+                    <li>DJ Oz + sonorização de grande alcance</li>
+                    <li>Iluminação avançada de pista e ambientação</li>
+                    <li>Estrutura com Telão / Projeção para retrospectivas e clipes</li>
+                    <li>Configuração personalizada conforme o espaço</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="regiao-banner">
+            <span class="regiao-titulo">📍 Área de Atendimento Itinerante</span>
+            <p><strong>Sorocaba • Itu • Campinas • Indaiatuba</strong> e cidades adjacentes</p>
         </div>
     </section>
 
@@ -71,7 +166,7 @@
         <div class="contato-container">
             <div class="contato-info">
                 <h3>Canais de Contato</h3>
-                <p class="contato-sub">Fale diretamente comigo ou envie os detalhes do seu evento ao lado para receber um orçamento personalizado.</p>
+                <p class="contato-sub">Atendendo <strong>Sorocaba, Itu, Campinas, Indaiatuba e região</strong>. Fale diretamente pelo WhatsApp ou envie os detalhes do seu evento ao lado para receber a composição ideal de estrutura.</p>
                 
                 <div class="info-items">
                     <a href="mailto:osmar.dj.oz@gmail.com" class="info-item">
@@ -128,7 +223,7 @@
                 </div>
                 <div class="input-group">
                     <textarea name="message" id="message" rows="4" required></textarea>
-                    <label for="message">Detalhes do Evento (Data, Local, Tipo)</label>
+                    <label for="message">Detalhes (Data, Cidade/Local, Tipo de Evento e Convidados)</label>
                 </div>
                 <button type="submit" class="btn-enviar">Enviar Proposta</button>
             </form>
@@ -143,6 +238,7 @@
     <footer class="footer">
         <div class="footer-content">
             <p class="marca">DJ Oz Eventos</p>
+            <p class="footer-regiao">Sorocaba • Itu • Campinas • Indaiatuba e Região</p>
             <p class="copy">© 2026 Todos os direitos reservados. Design by AI.<span id="admin-link-wrapper" style="display: none;"> | <a href="admin.html" style="color: var(--text-dim); text-decoration: none; transition: var(--transition-smooth);" onmouseover="this.style.color='var(--primary-color)'" onmouseout="this.style.color='var(--text-dim)'">Painel Admin</a></span></p>
         </div>
     </footer>

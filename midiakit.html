@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mídia Kit Oficial — DJ Oz Eventos | Sorocaba, Itu, Campinas e Indaiatuba</title>
+    <meta name="description" content="Mídia Kit Oficial do DJ Oz Eventos: mais de 15 anos de experiência em casamentos, 15 anos, bodas e confraternizações com estrutura itinerante completa.">
+    <meta property="og:title" content="Mídia Kit Oficial — DJ Oz Eventos">
+    <meta property="og:description" content="Conheça a trajetória, estruturas itinerantes e contatos do DJ Oz para Sorocaba, Itu, Campinas, Indaiatuba e região.">
+    <meta property="og:image" content="https://osmar1412.github.io/Dj-Oz/imagens/hero-bg.png">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #07070c;
+            --card: #10101a;
+            --card-soft: rgba(255, 255, 255, 0.04);
+            --cyan: #00f7ff;
+            --purple: #7000ff;
+            --text: #ffffff;
+            --muted: #b8c0cc;
+            --border: rgba(0, 247, 255, 0.28);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #040407;
+            color: var(--text);
+            line-height: 1.55;
+            padding-top: 76px;
+            padding-bottom: 40px;
+        }
+
+        /* BARRA DE AÇÕES (OCULTA NA IMPRESSÃO / PDF) */
+        .top-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(8, 8, 14, 0.94);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0, 247, 255, 0.25);
+            padding: 12px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .top-bar-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .top-bar-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 14px;
+            color: var(--cyan);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .top-bar-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .action-btn {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 12px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 30px;
+            border: 1px solid var(--cyan);
+            color: var(--cyan);
+            background: transparent;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .action-btn:hover {
+            background: rgba(0, 247, 255, 0.15);
+            transform: translateY(-2px);
+        }
+
+        .action-btn.primary {
+            background: linear-gradient(90deg, var(--cyan), var(--purple));
+            border: none;
+            color: #ffffff;
+            font-weight: 700;
+            box-shadow: 0 4px 16px rgba(0, 247, 255, 0.35);
+        }
+
+        .action-btn.whatsapp-btn {
+            border-color: #25d366;
+            color: #25d366;
+        }
+
+        .action-btn.whatsapp-btn:hover {
+            background: rgba(37, 211, 102, 0.15);
+        }
+
+        /* PÁGINA A4 */
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 24px auto;
+            background: radial-gradient(circle at 8% 12%, rgba(112, 0, 255, 0.18), transparent 42%),
+                        radial-gradient(circle at 92% 88%, rgba(0, 247, 255, 0.16), transparent 42%),
+                        var(--bg);
+            border: 1px solid rgba(0, 247, 255, 0.25);
+            border-radius: 14px;
+            padding: 14mm 15mm;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--cyan), var(--purple), var(--cyan));
+        }
+
+        /* HEADER PÁGINA 1 */
+        .mk-header {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 20px;
+            align-items: center;
+            padding-bottom: 16px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .mk-logo {
+            width: 240px;
+            max-width: 100%;
+            mix-blend-mode: screen;
+            margin-left: -10px;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .mk-kicker {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 11px;
+            letter-spacing: 2.5px;
+            color: var(--cyan);
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            display: inline-block;
+        }
+
+        .mk-headline {
+            font-size: 15px;
+            color: #f0f4f8;
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        .mk-region-pill {
+            display: inline-block;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 10.5px;
+            letter-spacing: 1px;
+            color: #ffffff;
+            background: rgba(0, 247, 255, 0.14);
+            border: 1px solid var(--cyan);
+            padding: 6px 12px;
+            border-radius: 20px;
+        }
+
+        .mk-photo-wrap {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 2px solid var(--cyan);
+            box-shadow: 0 0 24px rgba(0, 247, 255, 0.25);
+            aspect-ratio: 4 / 3.3;
+        }
+
+        .mk-photo-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 20%;
+            display: block;
+        }
+
+        /* SEÇÕES INTERNAS */
+        .mk-section {
+            margin-top: 16px;
+        }
+
+        .mk-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 15px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--cyan);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mk-title::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(0, 247, 255, 0.45), transparent);
+        }
+
+        .story-box {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 16px 18px;
+            font-size: 13px;
+            color: #e4e9f0;
+        }
+
+        .story-box p + p {
+            margin-top: 10px;
+        }
+
+        .story-box strong {
+            color: #ffffff;
+        }
+
+        /* MÉTRICAS */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-top: 14px;
+        }
+
+        .stat-card {
+            background: linear-gradient(145deg, rgba(0, 247, 255, 0.1), rgba(112, 0, 255, 0.1));
+            border: 1px solid rgba(0, 247, 255, 0.3);
+            border-radius: 12px;
+            padding: 12px 8px;
+            text-align: center;
+        }
+
+        .stat-card strong {
+            display: block;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 17px;
+            color: var(--cyan);
+            margin-bottom: 3px;
+        }
+
+        .stat-card span {
+            font-size: 11px;
+            color: var(--muted);
+            line-height: 1.3;
+            display: block;
+        }
+
+        /* ESPECIALIDADES */
+        .spec-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .spec-card {
+            background: var(--card-soft);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 12px 14px;
+        }
+
+        .spec-card h4 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 12.5px;
+            color: #ffffff;
+            margin-bottom: 4px;
+        }
+
+        .spec-card p {
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        /* PÁGINA 2 - ESTRUTURAS */
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .pkg-card {
+            background: var(--card);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 14px;
+            padding: 15px 14px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .pkg-card.featured {
+            border-color: var(--cyan);
+            background: linear-gradient(180deg, rgba(0, 247, 255, 0.1), rgba(112, 0, 255, 0.08));
+        }
+
+        .pkg-badge {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 9.5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--cyan);
+            margin-bottom: 6px;
+        }
+
+        .pkg-card h3 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 13.5px;
+            color: #ffffff;
+            margin-bottom: 6px;
+        }
+
+        .pkg-card .pkg-desc {
+            font-size: 11.5px;
+            color: var(--muted);
+            margin-bottom: 10px;
+        }
+
+        .pkg-card ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            margin-top: auto;
+        }
+
+        .pkg-card li {
+            font-size: 11.5px;
+            color: #eef2f7;
+            padding-left: 15px;
+            position: relative;
+        }
+
+        .pkg-card li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--cyan);
+            font-weight: 700;
+        }
+
+        /* REPERTÓRIO & DIFERENCIAIS */
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        .info-panel {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 15px 16px;
+        }
+
+        .info-panel h4 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 12.5px;
+            color: var(--cyan);
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .info-panel p {
+            font-size: 12px;
+            color: #e2e8f0;
+            margin-bottom: 10px;
+        }
+
+        .genre-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .genre-tags span {
+            font-size: 11px;
+            padding: 4px 10px;
+            border-radius: 20px;
+            background: rgba(0, 247, 255, 0.1);
+            border: 1px solid rgba(0, 247, 255, 0.3);
+            color: #ffffff;
+        }
+
+        .diff-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+
+        .diff-list li {
+            font-size: 12px;
+            color: #e4e9f0;
+            padding-left: 18px;
+            position: relative;
+        }
+
+        .diff-list li::before {
+            content: '★';
+            position: absolute;
+            left: 0;
+            color: var(--cyan);
+            font-size: 11px;
+        }
+
+        /* CAIXA DE CONTATOS CLICÁVEIS */
+        .contact-box {
+            background: linear-gradient(135deg, rgba(0, 247, 255, 0.12), rgba(112, 0, 255, 0.15));
+            border: 1.5px solid var(--cyan);
+            border-radius: 16px;
+            padding: 18px 20px;
+        }
+
+        .contact-box-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .contact-box-header h3 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 15px;
+            color: #ffffff;
+            letter-spacing: 1px;
+        }
+
+        .contact-box-header span {
+            font-size: 11.5px;
+            color: var(--cyan);
+            font-weight: 600;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .contact-link {
+            display: flex;
+            flex-direction: column;
+            background: rgba(7, 7, 12, 0.78);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 10px;
+            padding: 10px 14px;
+            text-decoration: none;
+            color: #ffffff;
+            transition: all 0.25s ease;
+        }
+
+        .contact-link:hover {
+            border-color: var(--cyan);
+            transform: translateY(-2px);
+        }
+
+        .contact-link small {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--cyan);
+        }
+
+        .contact-link strong {
+            font-size: 13px;
+            color: #ffffff;
+            word-break: break-all;
+        }
+
+        .contact-link.full-row {
+            grid-column: 1 / -1;
+        }
+
+        /* RODAPÉ DA PÁGINA A4 */
+        .page-footer {
+            margin-top: 16px;
+            padding-top: 10px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 11px;
+            color: var(--muted);
+        }
+
+        .page-footer strong {
+            font-family: 'Orbitron', sans-serif;
+            color: var(--cyan);
+            letter-spacing: 1px;
+        }
+
+        /* RESPONSIVO PARA CELULAR */
+        @media (max-width: 820px) {
+            body {
+                padding-top: 115px;
+            }
+            .page {
+                width: 94%;
+                min-height: auto;
+                padding: 20px 16px;
+                margin: 16px auto;
+            }
+            .mk-header,
+            .spec-grid,
+            .packages-grid,
+            .two-col,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .contact-link.full-row {
+                grid-column: auto;
+            }
+        }
+
+        /* REGRAS DE IMPRESSÃO / EXPORTAÇÃO PDF A4 */
+        @page {
+            size: A4 portrait;
+            margin: 0;
+        }
+
+        @media print {
+            body {
+                background: #07070c !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+            .top-bar {
+                display: none !important;
+            }
+            .page {
+                width: 210mm !important;
+                height: 297mm !important;
+                min-height: 297mm !important;
+                margin: 0 !important;
+                border: none !important;
+                border-radius: 0 !important;
+                box-shadow: none !important;
+                page-break-after: always;
+                break-after: page;
+            }
+            .page:last-of-type {
+                page-break-after: auto;
+                break-after: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- BARRA DE CONTROLES (NÃO APARECE NO PDF) -->
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <a href="index.html" class="action-btn">⬅ Voltar ao Site</a>
+            <span class="top-bar-title">Mídia Kit Oficial • DJ Oz</span>
+        </div>
+        <div class="top-bar-actions">
+            <button onclick="window.print()" class="action-btn primary">⬇️ Baixar / Salvar em PDF</button>
+            <a href="https://wa.me/5511947865370?text=Ol%C3%A1%20DJ%20Oz!%20Vi%20seu%20M%C3%ADdia%20Kit%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" class="action-btn whatsapp-btn">💬 WhatsApp</a>
+        </div>
+    </div>
+
+    <!-- ================= PÁGINA 1: APRESENTAÇÃO & TRAJETÓRIA ================= -->
+    <article class="page">
+        <div>
+            <header class="mk-header">
+                <div>
+                    <img src="imagens/logo-oficial.png" alt="DJ Oz Eventos & Experiências" class="mk-logo">
+                    <span class="mk-kicker">Mídia Kit & Portfólio Comercial</span>
+                    <p class="mk-headline">
+                        DJ Profissional e Estrutura Itinerante Completa de Som, Iluminação e Telão para Eventos Inesquecíveis.
+                    </p>
+                    <span class="mk-region-pill">📍 Sorocaba • Itu • Campinas • Indaiatuba e Região</span>
+                </div>
+                <div class="mk-photo-wrap">
+                    <img src="imagens/hero-bg.png" alt="DJ Oz em ação na pista">
+                </div>
+            </header>
+
+            <section class="mk-section">
+                <h2 class="mk-title">Trajetória & Credibilidade</h2>
+                <div class="story-box">
+                    <p>
+                        Com mais de <strong>16 anos de vivência real no mercado de eventos</strong>, o <strong>DJ Oz (Osmar Nascimento)</strong> traz do ABC Paulista para o interior de São Paulo uma bagagem sólida construída na prática — unindo técnica de pista, sensibilidade musical e visão completa de produção.
+                    </p>
+                    <p>
+                        Sua trajetória começou nos <strong>anos 2000</strong> integrando durante <strong>5 anos a empresa DJ de Casamento</strong> ao lado de seus primos. Em seguida, esteve à frente como <strong>proprietário do Espaço Oz por 11 anos</strong>, gerenciando o espaço completo com estrutura própria de <strong>som, iluminação e telão</strong>.
+                    </p>
+                    <p>
+                        Hoje atua em formato <strong>itinerante</strong>, levando composições próprias de estrutura sob medida para <strong>Sorocaba, Itu, Campinas, Indaiatuba e adjacências</strong> — com a segurança, pontualidade e cuidado de quem conhece o evento tanto da cabine do DJ quanto da gestão do espaço.
+                    </p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <strong>+16 Anos</strong>
+                        <span>De estrada em eventos sociais</span>
+                    </div>
+                    <div class="stat-card">
+                        <strong>11 Anos</strong>
+                        <span>Proprietário do Espaço Oz</span>
+                    </div>
+                    <div class="stat-card">
+                        <strong>5 Anos</strong>
+                        <span>Empresa DJ de Casamento</span>
+                    </div>
+                    <div class="stat-card">
+                        <strong>100%</strong>
+                        <span>Repertório eclético & pista cheia</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mk-section">
+                <h2 class="mk-title">Especialidades de Eventos</h2>
+                <div class="spec-grid">
+                    <div class="spec-card">
+                        <h4>💍 Casamentos & Mini Weddings</h4>
+                        <p>Trilha sonora pensada para cada momento — recepção, jantar, entradas especiais e pista vibrante que reúne todas as gerações.</p>
+                    </div>
+                    <div class="spec-card">
+                        <h4>👑 Festas de 15 Anos</h4>
+                        <p>Abertura marcante, sincronia perfeita com cerimonial e valsa, além de uma balada moderna e cheia de energia para jovens e família.</p>
+                    </div>
+                    <div class="spec-card">
+                        <h4>🥂 Bodas & Aniversários</h4>
+                        <p>Repertório afetivo e animado, mesclando grandes clássicos das décadas de 80, 90 e 2000 com os sucessos atuais.</p>
+                    </div>
+                    <div class="spec-card">
+                        <h4>🏢 Confraternizações & Corporativos</h4>
+                        <p>Pontualidade rigorosa, equipamento revisado, sonorização limpa para apresentações e descontração garantida na hora da festa.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <footer class="page-footer">
+            <strong>DJ OZ EVENTOS</strong>
+            <span>osmar1412.github.io/Dj-Oz • (11) 94786-5370</span>
+            <span>Página 01 / 02</span>
+        </footer>
+    </article>
+
+    <!-- ================= PÁGINA 2: ESTRUTURAS, REPERTÓRIO & CONTATO ================= -->
+    <article class="page">
+        <div>
+            <section class="mk-section" style="margin-top: 0;">
+                <h2 class="mk-title">Composições de Estrutura Itinerante</h2>
+                <p style="font-size: 12.5px; color: var(--muted); margin-bottom: 12px;">
+                    Cada local e cada celebração pedem uma configuração diferente. Trabalhamos com estruturas próprias e modulares que se adaptam perfeitamente a chácaras, fazendas, salões, buffets e espaços corporativos:
+                </p>
+
+                <div class="packages-grid">
+                    <div class="pkg-card">
+                        <span class="pkg-badge">Formato Compacto</span>
+                        <h3>Estrutura Essencial</h3>
+                        <p class="pkg-desc">Ideal para mini weddings, bodas e celebrações mais intimistas.</p>
+                        <ul>
+                            <li>DJ Oz + curadoria musical personalizada</li>
+                            <li>Sonorização nítida dimensionada ao local</li>
+                            <li>Iluminação compacta para pista</li>
+                            <li>Montagem elegante e discreta</li>
+                        </ul>
+                    </div>
+
+                    <div class="pkg-card featured">
+                        <span class="pkg-badge">★ Mais Procurada</span>
+                        <h3>Festa Completa</h3>
+                        <p class="pkg-desc">Perfeita para casamentos, 15 anos e aniversários em salões e chácaras.</p>
+                        <ul>
+                            <li>DJ Oz durante todo o evento</li>
+                            <li>Som de alta performance para pista cheia</li>
+                            <li>Iluminação dinâmica de pista e ambiente</li>
+                            <li>Integração total com cerimonial e buffet</li>
+                        </ul>
+                    </div>
+
+                    <div class="pkg-card">
+                        <span class="pkg-badge">Alto Impacto</span>
+                        <h3>Experiência Premium</h3>
+                        <p class="pkg-desc">Estrutura robusta para grandes festas, debutantes e eventos corporativos.</p>
+                        <ul>
+                            <li>Sonorização de grande alcance</li>
+                            <li>Iluminação avançada de pista</li>
+                            <li>Telão / Projeção para retrospectivas e clipes</li>
+                            <li>Projeto sob medida conforme o espaço</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mk-section">
+                <h2 class="mk-title">Estilo Musical & Diferenciais</h2>
+                <div class="two-col">
+                    <div class="info-panel">
+                        <h4>🎶 Estilo 100% Eclético (Open Format)</h4>
+                        <p>
+                            Nosso foco é sempre a <strong>pista cheia de energia e alegria</strong>. Antes do evento, alinhamos o perfil musical dos anfitriões e conduzimos a pista com leitura em tempo real para agradar dos amigos mais jovens aos familiares.
+                        </p>
+                        <div class="genre-tags">
+                            <span>Flashback 80s/90s/2000s</span>
+                            <span>Flash House</span>
+                            <span>Pop & Dance</span>
+                            <span>Eletrônica</span>
+                            <span>Sertanejo</span>
+                            <span>Funk & Axé</span>
+                            <span>MPB / Lounge</span>
+                            <span>Rock Clássico</span>
+                        </div>
+                    </div>
+
+                    <div class="info-panel">
+                        <h4>🏆 Por que escolher o DJ Oz?</h4>
+                        <ul class="diff-list">
+                            <li><strong>Visão de dono de espaço:</strong> 11 anos gerindo o Espaço Oz garantem organização, respeito ao local e zero improviso.</li>
+                            <li><strong>Parceiro do cerimonial:</strong> rigor absoluto com horários de montagem, passagem de som e protocolos da festa.</li>
+                            <li><strong>Estruturas modulares próprias:</strong> você contrata DJ + som + luz + telão em um só lugar, com padrão uniforme.</li>
+                            <li><strong>Atendimento regional ágil:</strong> cobertura dedicada para <strong>Sorocaba, Itu, Campinas, Indaiatuba e região</strong>.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mk-section">
+                <h2 class="mk-title">Ouça Nossos Sets & Solicite Seu Orçamento</h2>
+                <div class="contact-box">
+                    <div class="contact-box-header">
+                        <h3>Vamos transformar a pista do seu evento?</h3>
+                        <span>Orçamento personalizado • Sem compromisso</span>
+                    </div>
+
+                    <div class="contact-grid">
+                        <a href="https://wa.me/5511947865370" target="_blank" class="contact-link">
+                            <small>📱 WhatsApp / Celular (Resposta Rápida)</small>
+                            <strong>(11) 94786-5370</strong>
+                        </a>
+                        <a href="mailto:osmar.dj.oz@gmail.com" class="contact-link">
+                            <small>📧 E-mail Profissional</small>
+                            <strong>osmar.dj.oz@gmail.com</strong>
+                        </a>
+                        <a href="https://www.instagram.com/osmar.dj.oz" target="_blank" class="contact-link">
+                            <small>📸 Instagram</small>
+                            <strong>@osmar.dj.oz</strong>
+                        </a>
+                        <a href="https://www.youtube.com/@Dj-Oz8" target="_blank" class="contact-link">
+                            <small>▶️ Canal no YouTube</small>
+                            <strong>youtube.com/@Dj-Oz8</strong>
+                        </a>
+                        <a href="https://osmar1412.github.io/Dj-Oz/" target="_blank" class="contact-link full-row">
+                            <small>🌐 Site Oficial (Ouça os Sets no Player CDJ & Veja a Galeria de Eventos)</small>
+                            <strong>https://osmar1412.github.io/Dj-Oz/</strong>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <footer class="page-footer">
+            <strong>DJ OZ EVENTOS</strong>
+            <span>Sorocaba • Itu • Campinas • Indaiatuba e Adjacências</span>
+            <span>Página 02 / 02</span>
+        </footer>
+    </article>
+
+</body>
+</html>

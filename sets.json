@@ -1,17 +1,17 @@
 {
   "sets": [
     {
-      "titulo": "Set 01",
+      "titulo": "Flash House 90s • Vol. 1",
       "data": "01/03/2026",
       "audio": "audios/FH-A D A M FT AMY-ZOMBIE.mp3"
     },
     {
-      "titulo": "Set 02",
+      "titulo": "Clássicos Dance • Vol. 2",
       "data": "05/03/2026",
       "audio": "audios/FH-ACE OF BASE-BEAUTIFUL LIFE.mp3"
     },
     {
-      "titulo": "Set 3",
+      "titulo": "Energia de Pista • Vol. 3",
       "data": "04/07/2026",
       "audio": "audios/Set 3.mp3"
     }
