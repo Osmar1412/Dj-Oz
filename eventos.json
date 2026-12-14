@@ -19,6 +19,58 @@
         "videos/VD-06.mp4",
         "videos/VD-10.mp4"
       ]
+    },
+    {
+      "titulo": "Espaço Porcelana — Casamentos & 15 Anos",
+      "data": "Residente desde 2020",
+      "fotos": [
+        "imagens/eventos/porcelana-01.jpg",
+        "imagens/eventos/porcelana-02.jpg",
+        "imagens/eventos/porcelana-03.jpg",
+        "imagens/eventos/porcelana-04.jpg"
+      ],
+      "videos": []
+    },
+    {
+      "titulo": "Espaço Oz — Festa Flash Friends",
+      "data": "Acervo Espaço Oz",
+      "fotos": [
+        "imagens/eventos/flash-01.jpg",
+        "imagens/eventos/flash-02.jpg",
+        "imagens/eventos/flash-03.jpg",
+        "imagens/eventos/flash-04.jpg",
+        "imagens/eventos/flash-05.jpg",
+        "imagens/eventos/flash-06.jpg",
+        "imagens/eventos/flash-07.jpg",
+        "imagens/eventos/flash-08.jpg",
+        "imagens/eventos/flash-09.jpg"
+      ],
+      "videos": []
+    },
+    {
+      "titulo": "Espaço Oz — Festa Halloween",
+      "data": "Acervo Espaço Oz",
+      "fotos": [
+        "imagens/eventos/halloween-01.jpg",
+        "imagens/eventos/halloween-02.jpg",
+        "imagens/eventos/halloween-03.jpg",
+        "imagens/eventos/halloween-04.jpg",
+        "imagens/eventos/halloween-05.jpg",
+        "imagens/eventos/halloween-06.jpg",
+        "imagens/eventos/halloween-07.jpg",
+        "imagens/eventos/halloween-08.jpg",
+        "imagens/eventos/halloween-09.jpg"
+      ],
+      "videos": []
+    },
+    {
+      "titulo": "Colégio Poente do Sol — Festa Junina",
+      "data": "Eventos Escolares (+3 anos)",
+      "fotos": [
+        "imagens/eventos/poente-01.jpg",
+        "imagens/eventos/poente-02.jpg"
+      ],
+      "videos": []
     }
   ]
 }

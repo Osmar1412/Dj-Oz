@@ -33,7 +33,7 @@ document.addEventListener("DOMContentLoaded", function () {
     };
 
     // --- CARREGAR EVENTOS ---
-    fetch('eventos.json?v=1.0.1')
+    fetch('eventos.json?v=1.0.2')
     .then(res => res.json())
     .then(data => {
         const container = document.getElementById('eventos-container');
